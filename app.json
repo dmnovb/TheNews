@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "actual-news",
+    "slug": "actual-news",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "actual-news",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-status-bar",
+      "expo-font",
+      "expo-splash-screen"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "actual-news-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "dotenv": "^16.4.7",
+    "google-news-decoder": "^1.0.1",
+    "linkedom": "^0.18.12",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/mozilla__readability": "^0.4.2",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
